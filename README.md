@@ -1,4 +1,4 @@
-# Hi, I'm Habtamu Teamr 👋
+# Hi, I'm Haftamu Teamr 👋
 
 ### Software Engineering Graduate | Full-Stack Developer | AI & Machine Learning Enthusiast
 
