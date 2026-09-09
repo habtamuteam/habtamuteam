@@ -27,6 +27,7 @@ Woldia University, Ethiopia
 * JavaScript
 * SQL
 * Object-Oriented Programming
+* Robotics
 
 ### Web Development
 
