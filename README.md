@@ -66,7 +66,7 @@ Woldia University, Ethiopia
 
 ### 🏢 Property Management System
 
-A comprehensive property management system developed as my final-year Software Engineering project.
+A comprehensive property management system developed as a final-year Software Engineering group project (November 2025 – May 2026).
 
 **Technologies:** Next.js, Node.js, MySQL, REST APIs, JWT, RBAC
 
@@ -80,7 +80,7 @@ A comprehensive property management system developed as my final-year Software E
 * Role-based access control
 * Secure authentication
 
-The project covered the complete Software Development Life Cycle (SDLC) and received an **A grade**.
+The project covered the complete Software Development Life Cycle (SDLC) and received **A-** for implementation and **B+** for documentation.
 
 ---
 
