@@ -117,7 +117,7 @@ The project applies Object-Oriented Programming and database-management concepts
 
 **Industrial Parks Corporation — Ethiopia**
 
-Worked on a web-based Property Exit Management System.
+Worked on a web-based Property Exit Management System. **Internship grade: A.**
 
 Responsibilities included:
 
